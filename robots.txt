@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-# Sitemap: https://umipedia.com/sitemap.xml
+Sitemap: https://www.umipedia.com/sitemap.xml
