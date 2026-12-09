@@ -1,0 +1,23 @@
+# UmiPedia — 0 to 1 (Interactive Knowledge Constellation)
+
+> UmiPedia (https://www.umipedia.com/) is a free, zero-login interactive knowledge constellation uniting deep-time paleontology, web engineering history, tea craft, and global coffee terroir under one living hub.
+
+## Main Hub Pages
+
+- [Star Map Home (English)](https://www.umipedia.com/): Interactive 0-to-1 solar eclipse singularity and constellation star map with five-second micro-toys and community world voting.
+- [星图首页 (简体中文)](https://www.umipedia.com/zh-cn/): UmiPedia 简体中文知识星图总站与下一颗新星球公投入口。
+- [Worlds Directory (EN)](https://www.umipedia.com/worlds/) / [星系世界目录 (中文)](https://www.umipedia.com/zh-cn/worlds/): Complete readable guide to all live interactive worlds and cross-disciplinary evolutionary links.
+- [About UmiPedia (EN)](https://www.umipedia.com/about/) / [关于我们 (中文)](https://www.umipedia.com/zh-cn/about/): Editorial standards, science grounding, privacy-first zero-login pledge, and contact information.
+
+## Live Interactive Worlds
+
+- [Dear Dino (Paleontology & Evolution Lab)](https://dino.umipedia.com/): 8-language interactive paleontology lab featuring 4 geological strata, K-Pg asteroid extinction lab, 150-lineage Evolution Mixer, Mystery Fossil Codex, Dinosaur Encyclopedia (/dinosaurs/), and curated Dinosaur VS Battle Simulator (/versus/).
+- [WebApp Evolution Lab](https://webera.umipedia.com/): Hands-on history of web engineering from 1998 table layouts to modern AI-native interfaces.
+- [Tea Chronicle (寻茶记)](https://tea.umipedia.com/): Interactive 6-language Eastern tea brewing temperature lab, oxidation guide, and botanical caffeine evolution story.
+- [Coffee Alchemy](https://coffee.umipedia.com/): Interactive 8-language coffee roast curve, extraction, and global terroir laboratory.
+
+## Sitemaps, Organization & Contact
+
+- Sitemap: https://www.umipedia.com/sitemap.xml
+- GitHub Organization: https://github.com/UmiPedia
+- Contact: hello@umipedia.com
