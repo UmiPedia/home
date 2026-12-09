@@ -12,9 +12,9 @@
 ## Live Interactive Worlds
 
 - [Dear Dino (Paleontology & Evolution Lab)](https://dino.umipedia.com/): 8-language interactive paleontology lab featuring 4 geological strata, K-Pg asteroid extinction lab, 150-lineage Evolution Mixer, Mystery Fossil Codex, Dinosaur Encyclopedia (/dinosaurs/), and curated Dinosaur VS Battle Simulator (/versus/).
-- [WebApp Evolution Lab](https://webera.umipedia.com/): Hands-on history of web engineering from 1998 table layouts to modern AI-native interfaces.
-- [Tea Chronicle (寻茶记)](https://tea.umipedia.com/): Interactive 6-language Eastern tea brewing temperature lab, oxidation guide, and botanical caffeine evolution story.
-- [Coffee Alchemy](https://coffee.umipedia.com/): Interactive 8-language coffee roast curve, extraction, and global terroir laboratory.
+- [WebApp Evolution Lab (WebApp 进化论)](https://webera.umipedia.com/): Bilingual (EN & zh-CN) interactive 30-year web engineering museum covering 4 public roles (/roles/pm/, /roles/ui/, /roles/fe/, /roles/be/), 5 horizontal web eras from 1998 HTML tables to 2026 AI agents (/eras/), the live 5-role Era War-Room simulator (/war-room/), and 4 architecture comparisons (/compare/). Simplified Chinese edition: https://webera.umipedia.com/zh-cn/
+- [Tea Chronicle (寻茶记)](https://tea.umipedia.com/en/): 6-language interactive Song Dynasty Chabaixi foam art studio (/en/chabaixi/), 60–100°C tea brewing alchemy lab (/en/brew-lab/), 24 world tea dossiers across six Chinese tea families & botanicals (/en/teas/), 8 head-to-head tea comparisons (/en/compare/), 2,000-year tea evolution (/en/evolution/), and 12-question tea science quiz (/en/trivia/). Chinese root edition: https://tea.umipedia.com/
+- [Coffee Alchemy (醇香工坊)](https://coffee.umipedia.com/): 8-language interactive coffee roastery & extraction lab featuring 165–235°C Maillard acoustics (/roast-lab/), 60fps fluid latte art studio (/latte-art/), 24 world specialty coffee origin guides (/beans/), 10 head-to-head brewing comparisons (/compare/), coffee history (/evolution/), and 15-question chemistry quiz (/trivia/).
 
 ## Sitemaps, Organization & Contact
 
